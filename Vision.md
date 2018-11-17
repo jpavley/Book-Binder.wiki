@@ -1,1 +1,11 @@
-TBD
+The basic idea of Book Binder is that you walk into comic book store and spot an issue of Iron Man. Do you have it already? Do you need it to complete a story arc? Should you buy it?
+
+To support this basic idea Book Binder is not fancy, it's fast, and it's focused. Book Binder enable comic book collection with a touch or a snapshot. 
+
+Fancy UX is great to look at, but can be hard to use. Novelty is often the enemy of utility. Book Binder is not aiming to win any Apple Design Awards. Most of the Book Binder user interface and interaction is stock iOS. This vanilla aesthetic mean Book Binder should be compatible with accessibility. (If not please let me know and open a bug.)
+
+I don't about you, but I hate apps that check with the server before I can use them. I hate any app interaction that isn't instant. All Book Binder data is local data or uses the facilities of Apple to store and load data like cover photos. Book Binder doesn't have a backend or servers of its own. Book Binder doesn't collect any user data. Book Binder does ask you sign in or create an account. All these client-server interactions are frictions and we all have more than enough friction in our lives.
+
+Back in the time, when mobile app were first introduced, the idea was that each app should have a _single responsibility_. The Single Responsibility Principle is a best practice from software design and used to make sure software building blocks, called _classes_ are simple and easy to build upon. Well, long story short, I think the SRP, and the rest of the SOLID principles, should be applied to mobile apps. If an app really only as one job to do, and can collaborate with a network of apps, then the app will be fast and friendly. Users won't need a manual or tutorial to figure things out. Lucky for us the natural constraints of a mobile phone (small screens, spotty connectivity, soft keyboard) means a well designed and well implemented mobile app already obeys the SRP. And yet, I've seen many apps try to break through the SRP to the detriment of users and usability.
+
+Book Binder is focus on basic idea, a single responsibility: enabling comic book collection with a touch or a snapshot.
