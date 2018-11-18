@@ -10,4 +10,6 @@ In the original design, the only wireframe created before coding was a visualiza
 
 This is fairly religious express of the original design wireframe with standard iOS controls. It's a little bit simplified with a series title and era at the section headline and the publisher as the section subhead.
 
+the "+" button in the navigation bar might mean add a work or add series.
+
 [[https://github.com/jpavley/Book-Binder/blob/master/UX%20Designs/Screen%20Shot%202018-11-18%20at%2011.56.43%20AM.png]]
