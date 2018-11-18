@@ -25,4 +25,10 @@ The features of Xcode 10 are used to create, edit, build, and test Book Binder's
 
 ## View
 
+I'm using `UICollectionView` as my presentation manager for summary view and I subclass `UICollectionViewCell` and `UICollectionReusableView` to access custom controls and do some custom drawing in each.
+
+- `CollectionViewCell` is used for each item in a section and displays a workID in a `UILabel` or an icon in a `UIImageView`. There is some editing and selection management code that is currently unlaced and commented out.
+
+- `CollectionReusableView` is used for collection view section headers so that I can display the publisher, era, and series data in two labels. I also draw dotted lines between each section by overriding `draw(_ rect:)`
+
 ## Controller
