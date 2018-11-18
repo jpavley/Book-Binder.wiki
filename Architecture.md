@@ -1,1 +1,3 @@
-TBD
+The architecture, which is to say, the software design of Book Binder has, um, _evolved_ quite a bit as I've worked on the project. Which is to say I'm made a lot of mistakes, got too abstract, tried to solve too many problems, and had to learn some hard lessons a long the way of writing this app. Which really, is how every project goes.
+
+If you look at the model folder you'll find two files right now: JsonModel.swift and sample1.json. Eventually sample1.json will move the Book Binder Model Tests directory as it represents a dataset for testing JsonModel.
