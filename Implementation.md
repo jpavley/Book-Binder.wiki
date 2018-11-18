@@ -32,3 +32,7 @@ I'm using `UICollectionView` as my presentation manager for summary view and I s
 - `CollectionReusableView` is used for collection view section headers so that I can display the publisher, era, and series data in two labels. I also draw dotted lines between each section by overriding `draw(_ rect:)`
 
 ## Controller
+
+I am using two main `UIViewControllers`: one for the summery view and one for the detail view. Most of the interesting work in summary view is managing the `UICollectionView`, `UserDefaults`, and decoding JSON. Most of the interesting work in the detail view is managing all the controllers and user actions. None of this work is so interesting that it needs much explanation.
+
+I've put all the code that deals with data management into `DataHelper.swift`. It's a library of function that is useful for any app that reads and writes to `UserDefaults` by encoding and decoding JSON. The functions are nicely documented in the code.
