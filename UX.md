@@ -5,3 +5,5 @@ In the original design, the only wireframe created before coding was a visualiza
 [[https://github.com/jpavley/Book-Binder/blob/master/UX%20Designs/UX%20for%20Book%20Binder%20Summary%20View.png]]
 
 # MVP 0.1
+
+[[https://github.com/jpavley/Book-Binder/blob/master/UX%20Designs/Screen%20Shot%202018-11-18%20at%2011.56.43%20AM.png]]
