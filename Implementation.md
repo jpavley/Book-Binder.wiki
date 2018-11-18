@@ -15,3 +15,14 @@ The features of Xcode 10 are used to create, edit, build, and test Book Binder's
 - Performance Tests
 
 # Coding
+
+## Model
+
+- `JsonModel` implements `Codable` and provides initializers as well.
+- `JsonVolume` and `JsonWork`, both codable, are nested inside `JsonModel` such that their types are `JsonModel.JsonVolume` and `JsonModel.JsonVolume.JsonWork`
+- `JsonModel` stories `JsonVolume`s in arrays and `JsonVolume` stories `JsonWork`s in arrays. To get the a work of the a volume you just need to know the index of each.
+- In an extension to `JsonModel` I provide several helper computed vars and methods. They are well documented in the code. My favorite is `selectedVolumeSelectedCollectedWork` which returns the current work for the current volume, if that work is collected (being tracked by the user). It probably needs to be an optional!
+
+## View
+
+## Controller
