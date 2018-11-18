@@ -21,6 +21,12 @@ The original design didn't worry about detail view so it was slapped together an
 - The navigation bar enables the user to return to the summary view and displays the title "book". This should probably be the title of the work.
 - At the top of the view is a headline with the title of the work and subhead with the name of publisher and era of the work. This doesn't match the current summary view and needs to be updated. Much depends on what I do with the title in the Navbar. There isn't much room in the Navbar for long work titles.
 - In the center of the view is a photo of the work's cover. The image displayed is a placeholder that will be used if the user doesn't have a cover photo for this work. I'm thinking of providing a different placeholder for each major publisher.
--  Below the cover photo is a hodgepodge of controls that display the series volume number, the work's issue number, the works variant letter, and a switch that both indicates and controls ownership. 
+-  Below the cover photo is a hodgepodge of controls that display the series volume number, the work's issue number, the works variant letter, and a switch that both indicates and controls ownership.
+- In the toolbar at the bottom is a trash button for deleting the work from the series, a camera button for adding a cover photo, and a plus button for, perhaps, adding another issue to the series.
 
 Clearly the volume number needs to go away or up above. These days most comic book series don't use volume numbers property. Each volume is volume 1 even thought the series has been restarted. Volume number is only interesting in the case where it's used to indicate the era of a series.
+
+The issue number and variant letter should be merged into a single field because that is how comic book sellers ID works: Fantastic Four issue 5 with variant cover b is listed as "Fantastic Four 5b. 
+
+The delete button is problematic and needs to go away. It could mean "don't track this issue" or "this issue number was skipped". Both concepts are tricky and don't need a single touch to implement them. It's too easy to untrack an issue and hard to get it back.
+
