@@ -32,7 +32,9 @@ The delete button is problematic and needs to go away. It could mean "don't trac
 
 [[https://github.com/jpavley/Book-Binder/blob/master/UX%20Designs/Screen%20Shot%202018-11-18%20at%2011.56.54%20AM.png]]
 
-#MVP 0.1
+#MVP 0.2
+
+[[https://github.com/jpavley/Book-Binder/blob/master/UX%20Designs/mvp_0_2_screenshots/IMG_0448.png]]
 
 ## Summary View
 
