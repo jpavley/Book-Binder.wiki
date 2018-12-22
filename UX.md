@@ -34,9 +34,9 @@ The delete button is problematic and needs to go away. It could mean "don't trac
 
 # MVP 0.2
 
-[[https://github.com/jpavley/Book-Binder/blob/master/UX%20Designs/mvp_0_2_screenshots/IMG_0448.png]]
-
 ## Summary View
+
+[[https://github.com/jpavley/Book-Binder/blob/master/UX%20Designs/mvp_0_2_screenshots/IMG_0448.png]]
 
 ### Add Issue Popover View
 
