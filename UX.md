@@ -31,3 +31,15 @@ The issue number and variant letter should be merged into a single field because
 The delete button is problematic and needs to go away. It could mean "don't track this issue" or "this issue number was skipped". Both concepts are tricky and don't need a single touch to implement them. It's too easy to untrack an issue and hard to get it back.
 
 [[https://github.com/jpavley/Book-Binder/blob/master/UX%20Designs/Screen%20Shot%202018-11-18%20at%2011.56.54%20AM.png]]
+
+#MVP 0.1
+
+## Summary View
+
+### Add Issue Popover View
+
+## Add/Edit Series Popover View
+
+## Detail View
+
+## Edit Issue Popover View
