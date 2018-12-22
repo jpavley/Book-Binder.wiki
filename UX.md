@@ -42,6 +42,8 @@ The delete button is problematic and needs to go away. It could mean "don't trac
 
 ## Add/Edit Series Popover View
 
+[[https://github.com/jpavley/Book-Binder/blob/master/UX%20Designs/mvp_0_2_screenshots/IMG_0449.png]]
+
 ## Detail View
 
 ## Edit Issue Popover View
