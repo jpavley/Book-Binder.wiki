@@ -34,6 +34,16 @@ The delete button is problematic and needs to go away. It could mean "don't trac
 
 # MVP 0.2
 
+The Book Binder UX changed dramatically with MVP 0.2. I realized several revelations after implementing the original design, show it around, and attending an Apple Enterprise Design Lab:
+
+- First, given the random nature of issue numbering and variant editions and the lack of an identification standard there is no way I can reliably predict the number and designations of issues between a "first issue" and a "current issue"
+- Second, I was trying to "boil the ocean". I needed to focus on the "golden thread" for the Book Binder main use case: Snap a photo of a comic, add it to a collection, starting tracking.
+- Third, that standard UIKit views were my best bet in accomplishing the second revelation. I don't need to create new bespoke views, I need to figure out how to use the standard views better!
+
+Thus the MVP 0.2 incarnation of Book Binder looks a lot like Apple's Photos App only focused on comic book collecting.
+
+BTW, I've seen a few other comic book collecting apps, like CLS Comics and Midtown Comics. They are backed by databases and do what I thought Book Binder needed to do. CLS Comics and Midtown Comics are great at their jobs, enabling the user to search for characters and artists or purchase specific issues. Book Binder is not a replacement. Most importantly I don't don't to have a backend or server-side database for Book Binder.
+
 ## Summary View
 
 [[https://github.com/jpavley/Book-Binder/blob/master/UX%20Designs/mvp_0_2_screenshots/IMG_0448.png]]
