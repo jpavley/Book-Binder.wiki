@@ -82,4 +82,6 @@ Detail view commands:
 
 ## Edit Issue Popover View
 
+Touching the Edit Button on the detail view opens the Edit Issue Popover View. Here the user can change the issue number and variant info as well as use a new photo to represent the cover image.
+
 [[https://github.com/jpavley/Book-Binder/blob/master/UX%20Designs/mvp_0_2_screenshots/IMG_0451.png]]
