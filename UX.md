@@ -66,7 +66,17 @@ Touching the Edit Button in a series header or the "+" button in the toolbar ope
 
 ## Detail View
 
-The Book Binder MVP 0.2 detail view has not changed much from MVP 0.1. The 
+The Book Binder MVP 0.2 detail view has not changed much from MVP 0.1: 
+
+- The cover image is larger.
+- The layout is less cluttered.
+
+Detail view commands:
+- Toggling the owned switch off fades the cover image out, Toggling it on removes the fade. This alpha value of the cover image, related to ownership, is respected by the summary view.
+- The Trash Button deletes the issue.
+- The Camera Button lets the user take a photo or use a an image from the user's phone's photo library for the cover.
+- The Edit Button lets the user edit the metadata of the issue.
+- Shaking the phone undoes a delete or edit command.
 
 [[https://github.com/jpavley/Book-Binder/blob/master/UX%20Designs/mvp_0_2_screenshots/IMG_0450.png]]
 
