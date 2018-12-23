@@ -46,15 +46,27 @@ BTW, I've seen a few other comic book collecting apps, like CLS Comics and Midto
 
 ## Summary View
 
+The Book Binder summary view displays comic book covers organized by series. No other details. Users can edit a series, add a series, add an issue to a series, and snap a cover. Faded covers represent issues that are no owned by the user. Touching a cover takes the user to the detail view for that issue.
+
 [[https://github.com/jpavley/Book-Binder/blob/master/UX%20Designs/mvp_0_2_screenshots/IMG_0448.png]]
 
 ### Add Issue Popover View
 
+Touching the "+" button, which occupies that last cell of a series, opens the Add Issue Popover View where the user can add an issue to the associated series. The user can give that issue a number, variant info, and a cover.
+
+For all popover views the background view is blurred so that the user understands the context: A popover is not a new view, it's an extension of the current view. 
+
+(Screenshot TBD)
+
 ## Add/Edit Series Popover View
+
+Touching the Edit Button in a series header or the "+" button in the toolbar opens the Add/Edit Series Popover View where the user can can edit an existing series or add a new series. Series info includes publisher name, series name, era year, and a default cover image.
 
 [[https://github.com/jpavley/Book-Binder/blob/master/UX%20Designs/mvp_0_2_screenshots/IMG_0449.png]]
 
 ## Detail View
+
+The Book Binder MVP 0.2 detail view has not changed much from MVP 0.1. The 
 
 [[https://github.com/jpavley/Book-Binder/blob/master/UX%20Designs/mvp_0_2_screenshots/IMG_0450.png]]
 
